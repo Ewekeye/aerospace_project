@@ -1,1 +1,2 @@
 Rocket Simulation Version 1
+Adding thrust and drag coefficients for version 2
